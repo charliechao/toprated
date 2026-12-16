@@ -4,13 +4,13 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>List Your Business | TopRated NZ</title>
+    <title>Featured Business Listings | TopRated NZ</title>
     <meta name="description"
-        content="Request a TopRated NZ business listing. See what information to submit, how requests are reviewed, and what happens after you apply.">
+        content="Apply for a TopRated NZ featured listing for NZ$19 per month including GST. Pay securely through Stripe, then we review your application.">
     <link rel="canonical" href="https://toprated.nz/contact">
-    <meta property="og:title" content="List Your Business | TopRated NZ">
+    <meta property="og:title" content="Featured Business Listings | TopRated NZ">
     <meta property="og:description"
-        content="Request a TopRated NZ business listing and learn what information to submit, how requests are reviewed, and what happens next.">
+        content="Apply for a paid TopRated NZ featured listing. NZ$19 per month including GST.">
     <meta property="og:type" content="website">
     <meta property="og:url" content="https://toprated.nz/contact">
     <script type="application/ld+json">
@@ -19,9 +19,9 @@
         "@type": "ContactPage",
         "@id": "https://toprated.nz/contact#webpage",
         "url": "https://toprated.nz/contact",
-        "name": "Request a Business Listing on TopRated NZ",
-        "description": "How to request consideration for a TopRated NZ business listing.",
-        "dateModified": "2026-07-28",
+        "name": "Apply for a Featured Listing on TopRated NZ",
+        "description": "Apply for a featured listing at NZ$19 per month including GST.",
+        "dateModified": "2026-12-17",
         "about": {
             "@type": "Organization",
             "@id": "https://toprated.nz/#organization",
@@ -144,10 +144,9 @@
                 <span class="text-primary"
                     style="font-weight: 700; text-transform: uppercase; letter-spacing: 2px; font-size: 0.9rem;">Grow
                     Your Reach</span>
-                <h1 style="margin-top: 1rem;">List Your Business <br>on <span class="text-primary">TopRated NZ</span>
+                <h1 style="margin-top: 1rem;">Get a Featured Listing <br>on <span class="text-primary">TopRated NZ</span>
                 </h1>
-                <p class="text-muted" style="max-width: 700px; margin: 1rem auto 0;">Request consideration for a
-                    city, category, or nationwide listing and give the editorial team the details needed to review it.</p>
+                <p class="text-muted" style="max-width: 700px; margin: 1rem auto 0;">Get a clearly labelled sponsored placement in a relevant guide. Apply online, pay securely through Stripe, and we’ll review where your business fits.</p>
             </div>
         </section>
 
@@ -198,25 +197,20 @@
 
                 <!-- Form Side -->
                 <div class="glass-card">
-                    <form action="https://api.web3forms.com/submit" method="POST">
-                        <input type="hidden" name="access_key" value="6da57051-f332-4d86-ada7-4778816134bc">
-                        <input type="hidden" name="subject" value="New Business Listing Request">
-                        <input type="hidden" name="from_name" value="TopRated NZ Listing Service">
-                        <input type="hidden" name="redirect" value="https://toprated.nz/success">
-
-                        <!-- Anti-spam Honeypot -->
-                        <input type="checkbox" name="botcheck" class="hidden" style="display: none;" autocomplete="off"
-                            aria-hidden="true">
+                    <h2 style="margin-bottom: .5rem;">NZ$19 per month</h2>
+                    <p style="margin-bottom: 1.3rem;">Including GST. Renews monthly until cancelled. No free listing applications.</p>
+                    <form action="https://toprated.nz/featured-listing/apply" method="POST">
+                        <div hidden aria-hidden="true"><label>Leave blank <input name="company_fax" tabindex="-1" autocomplete="off"></label></div>
                         <div class="form-grid">
                             <div class="form-group">
                                 <label for="business_name">Business Name *</label>
                                 <input type="text" id="business_name" name="business_name" class="form-input"
-                                    placeholder="e.g. Auckland Builders Ltd" required>
+                                    placeholder="e.g. Auckland Builders Ltd" maxlength="150" required>
                             </div>
                             <div class="form-group">
-                                <label for="website">Website URL</label>
+                                <label for="website">Business website URL *</label>
                                 <input type="url" id="website" name="website" class="form-input"
-                                    placeholder="https://www.yourbusiness.co.nz">
+                                    placeholder="https://www.yourbusiness.co.nz" maxlength="450" required>
                             </div>
                         </div>
 
@@ -244,6 +238,7 @@
                                     <option value="Hamilton">Hamilton</option>
                                     <option value="Tauranga">Tauranga</option>
                                     <option value="Dunedin">Dunedin</option>
+                                    <option value="Nationwide">Nationwide</option>
                                     <option value="Other">Other NZ City</option>
                                 </select>
                             </div>
@@ -252,37 +247,29 @@
                         <div class="form-grid">
                             <div class="form-group">
                                 <label for="name">Your Name *</label>
-                                <input type="text" id="name" name="name" class="form-input" placeholder="John Doe"
+                                <input type="text" id="name" name="name" class="form-input" placeholder="John Doe" maxlength="120"
                                     required>
                             </div>
                             <div class="form-group">
                                 <label for="email">Email Address *</label>
                                 <input type="email" id="email" name="email" class="form-input"
-                                    placeholder="john@example.com" required>
+                                    placeholder="john@example.com" maxlength="254" required>
                             </div>
-                        </div>
-
-                        <div class="form-group">
-                            <label for="phone">Phone Number</label>
-                            <input type="tel" id="phone" name="phone" class="form-input" placeholder="021 123 4567">
                         </div>
 
                         <div class="form-group">
                             <label for="message">About Your Business *</label>
                             <textarea id="message" name="message" class="form-textarea"
-                                placeholder="Briefly describe your services and why you should be featured..."
+                                placeholder="Describe your main service and the area you cover." maxlength="1200"
                                 required></textarea>
                         </div>
 
-                        <div style="margin-top: 2rem;">
-                            <button type="submit" class="btn btn-primary"
-                                style="width: 100%; font-size: 1.1rem; padding: 1rem;">Submit Listing Request</button>
-                        </div>
-                        <p
-                            style="text-align: center; font-size: 0.8rem; color: var(--color-text-muted); margin-top: 1rem;">
-                            By submitting, you agree to our <a href="/terms" class="text-primary">Terms of
-                                Service</a>.
-                        </p>
+                        <p style="margin: 1rem 0;">We review your application after payment. If we decline it, we’ll cancel the subscription and refund your first payment in full.</p>
+                        <label for="terms" style="display: block; margin-bottom: 1.2rem;">
+                            <input type="checkbox" id="terms" name="terms" value="accepted" required>
+                            I agree to the <a href="/advertising-and-listing-policy">featured listing terms</a> and have read the <a href="/privacy">privacy policy</a>.
+                        </label>
+                        <button type="submit" class="btn btn-primary" style="width: 100%; font-size: 1.1rem; padding: 1rem;">Continue to Stripe</button>
                     </form>
                 </div>
             </div>
@@ -295,23 +282,20 @@
                     If you want a logo or image considered, provide an approved, clear asset that the business has
                     permission to use.</p>
 
-                <h2 style="margin: 2.5rem 0 1rem;">What Happens After You Submit</h2>
+                <h2 style="margin: 2.5rem 0 1rem;">What Happens After You Pay</h2>
                 <ol style="line-height: 1.8; padding-left: 1.5rem;">
                     <li><strong>Fit review:</strong> we check location, category relevance, service clarity, and whether
                         the request suits the current directory structure.</li>
                     <li><strong>Information check:</strong> public-facing details may be checked against the business
                         website or other material you provide.</li>
                     <li><strong>Editorial decision:</strong> TopRated may edit promotional wording, choose a more
-                        accurate category, request clarification, publish the listing, or decline the request.</li>
+                        accurate category, request clarification, or publish a featured listing. If we decline, we cancel and refund the first payment in full.</li>
                     <li><strong>Future corrections:</strong> once published, factual updates can be sent through the
                         documented correction process.</li>
                 </ol>
 
                 <h2 style="margin: 2.5rem 0 1rem;">Submission Does Not Guarantee Rank</h2>
-                <p style="line-height: 1.8;">A listing request is an invitation for review, not a guarantee of
-                    publication, a particular position, or favourable editorial language. Commercial enquiries and
-                    editorial ranking are handled separately. Featured or promotional visibility is labelled where
-                    applicable.</p>
+                <p style="line-height: 1.8;">Featured placements are labelled as sponsored and are separate from editorial rankings.</p>
 
                 <p style="line-height: 1.8; margin-top: 1.5rem;">Before submitting, read the
                     <a href="/business-listing-guidelines">business listing guidelines</a>. For more detail about
@@ -320,7 +304,7 @@
                     <a href="/advertising-and-listing-policy">advertising and listing policy</a>. To report an
                     inaccurate existing listing, use the <a href="/corrections-policy">corrections process</a> instead.
                 </p>
-                <p class="seo-updated"><i class="fas fa-calendar-check"></i> Last updated: July 2026</p>
+                <p class="seo-updated"><i class="fas fa-calendar-check"></i> Last updated: December 2026</p>
             </div>
         </section>
     </main>
@@ -331,15 +315,6 @@
     <!-- Scripts -->
     <script src="/js/include.js?v=20260726"></script>
     <script src="/js/main.js"></script>
-    <script>
-        // Dynamically set the success redirect URL
-        document.addEventListener('DOMContentLoaded', () => {
-            const redirectInput = document.querySelector('input[name="redirect"]');
-            if (redirectInput) {
-                redirectInput.value = window.location.origin + '/success.html';
-            }
-        });
-    </script>
 </body>
 
 </html>
